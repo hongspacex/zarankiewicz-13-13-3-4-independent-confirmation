@@ -4,6 +4,8 @@ Author: Hong Xiang (项宏), Independent Researcher
 ORCID: 0009-0003-6242-1169
 Contact: xianghongblog@gmail.com
 Date: 2026-12-26
+Zenodo DOI: 10.5281/zenodo.25652487 (https://doi.org/10.5281/zenodo.25652487)
+Concept DOI (all versions): 10.5281/zenodo.25652486
 
 ## Statement and priority
 
@@ -20,7 +22,7 @@ Prior work cited:
 File: `z1313_102_independent_confirmation_20261226.tar.gz`
 SHA256: `7acef6b247d9ac13d3bb72bb1a9c257fb602867a1ae5b7e9bf99e0b9ed768b48`
 
-The same package is deposited on Zenodo (see the Zenodo record for its DOI).
+The same package is deposited on Zenodo: https://zenodo.org/records/25652487 (DOI: 10.5281/zenodo.25652487).
 
 ## Evidence and trust boundary
 
